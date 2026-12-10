@@ -1,6 +1,6 @@
 # ObraSeguraTech: propuesta de producto para seguridad e higiene en obra
 
-Trabajo práctico integrador (Grupo 9) — Tecnicatura Superior en Ciencias de Datos e Inteligencia Artificial, IFTS N° 33 (Buenos Aires), presentado en noviembre de 2026.
+Trabajo práctico integrador (Grupo 9) — Tecnicatura Superior en Ciencias de Datos e Inteligencia Artificial, IFTS N° 33 (Buenos Aires), presentado en noviembre de 2026. Calificación: 9.
 
 **Trabajo grupal:** Fernanda Perez, Mercedes Sosa, Lissette Fuentes Lorca y Nancy Riquelme.
 
