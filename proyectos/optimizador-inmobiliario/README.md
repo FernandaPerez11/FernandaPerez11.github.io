@@ -2,7 +2,7 @@
 
 Trabajo práctico integrador de la materia **Desarrollo de Sistemas de IA** — Tecnicatura Superior en Ciencias de Datos e Inteligencia Artificial, IFTS N° 33 (Buenos Aires, 2026). Calificación: 9.
 
-**Trabajo grupal:** Fernanda Perez, Nancy Riquelme, Nahuel Linares y Mercedes Sosa.
+**Trabajo grupal** de cuatro integrantes.
 
 ## Problema
 Buscar una primera vivienda en la ciudad es difícil en un mercado complejo y desajustado. Propusimos un sistema que combina reglas de negocio y predicción para agilizar la búsqueda.

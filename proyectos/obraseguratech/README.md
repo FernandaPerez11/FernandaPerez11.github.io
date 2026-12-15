@@ -2,7 +2,7 @@
 
 Trabajo práctico integrador (Grupo 9) — Tecnicatura Superior en Ciencias de Datos e Inteligencia Artificial, IFTS N° 33 (Buenos Aires), presentado en noviembre de 2026. Calificación: 9.
 
-**Trabajo grupal:** Fernanda Perez, Mercedes Sosa, Lissette Fuentes Lorca y Nancy Riquelme.
+**Trabajo grupal** de cuatro integrantes (Grupo 9).
 
 > Es una **propuesta de producto** pensada para presentar a un posible cliente. Todavía no está desarrollada.
 
