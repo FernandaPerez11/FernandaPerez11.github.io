@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="hark-hero.css" />
     <style>
       .x-badge { display: flex; align-items: center; gap: 16px; }
+      .x-transit img { width: 100%; height: auto; border-radius: var(--r-s); margin-top: 8px; }
       .x-badge img { width: 96px; height: auto; flex: none; border-radius: var(--r-s); }
       .x-badge p { margin: 0; }
       .x-badge p + p { margin-top: 4px; }
@@ -102,9 +103,9 @@
           <div class="cards">
             <div>
               <h3>NASA Exoplanet Watch</h3>
-              <p><span class="chip chip--solid">Primer análisis completo</span> <span class="pill">2026</span></p>
+              <p><span class="chip chip--solid">2 tránsitos publicados en AAVSO</span> <span class="pill">2026</span></p>
               <p>Proyecto de ciencia ciudadana de la NASA. Analizo imágenes de telescopio para medir tránsitos de exoplanetas y armar curvas de luz con el software EXOTIC.</p>
-              <p>Analicé con EXOTIC (Python) un tránsito del exoplaneta WASP-52 b con datos del telescopio robótico MicroObservatory (25/09/2017).</p>
+              <p>Analicé con EXOTIC (Python) tránsitos de los exoplanetas WASP-52 b y WASP-2 b con datos del telescopio robótico MicroObservatory. Detalle y gráficos en <a class="link" href="#transitos">Mis tránsitos</a>.</p>
               <ul>
                 <li>Profundidad del tránsito 3,43% ± 0,32 (valor esperado 3,30%)</li>
                 <li>Tiempo central a ~1 minuto de la predicción</li>
@@ -112,7 +113,7 @@
               </ul>
               <p>Certificado de participación de NASA's Universe of Learning, 4 de diciembre de 2026.</p>
               <p class="fineprint">Observadora AAVSO · código FPBA</p>
-              <p><a class="link" href="https://apps.aavso.org/exosite/?obscode=FPBA&amp;search=true" target="_blank" rel="noopener">Ver mi observación publicada en AAVSO (ref. 20528)</a></p>
+              <p><a class="link" href="https://apps.aavso.org/exosite/?obscode=FPBA&amp;search=true" target="_blank" rel="noopener">Ver mis observaciones publicadas en AAVSO (ref. 20528 y 20970)</a></p>
             </div>
             <div>
               <h3>Optimizador Inmobiliario</h3>
@@ -144,6 +145,38 @@
               <p>Análisis de datos aplicados a estadística y probabilidad.</p>
             </div>
           </div>
+        </section>
+
+        <section class="section" id="transitos" data-nav="Mis tránsitos">
+          <div class="head">
+            <p class="head__eyebrow">Mis tránsitos</p>
+            <h2>Planetas que vi pasar frente a su estrella.</h2>
+          </div>
+          <div class="cards">
+            <div class="x-transit">
+              <h3>WASP-52 b</h3>
+              <p><span class="pill">Observado 25/09/2017</span> <span class="pill">Analizado 04/12/2026</span></p>
+              <p>Júpiter caliente en la constelación de Pegaso. Curva de luz armada con EXOTIC sobre imágenes de MicroObservatory.</p>
+              <ul>
+                <li>Profundidad del tránsito 3,43% ± 0,32 (esperado 3,30%)</li>
+                <li>Tiempo central a ~1 minuto de la predicción</li>
+              </ul>
+              <img src="transitos/wasp-52b-curva.png" alt="Curva de luz del tránsito de WASP-52 b" loading="lazy" />
+              <p class="fineprint">AAVSO ref. 20528 · código FPBA</p>
+            </div>
+            <div class="x-transit">
+              <h3>WASP-2 b</h3>
+              <p><span class="pill">Observado 19/10/2021</span> <span class="pill">Analizado 15/12/2026</span></p>
+              <p>Júpiter caliente en la constelación del Delfín, a unos 500 años luz. Elegí yo misma la estrella objetivo y las de comparación.</p>
+              <ul>
+                <li>Tiempo central 2459507,6586 ± 0,0025 BJD, a 3 minutos de la predicción y dentro del margen de error</li>
+                <li>62 mediciones en 3,8 horas de observación</li>
+              </ul>
+              <img src="transitos/wasp-2b-curva.png" alt="Curva de luz del tránsito de WASP-2 b" loading="lazy" />
+              <p class="fineprint">AAVSO ref. 20970 · código FPBA</p>
+            </div>
+          </div>
+          <p><a class="link" href="https://apps.aavso.org/exosite/?obscode=FPBA&amp;search=true" target="_blank" rel="noopener">Ver mis observaciones en la base de exoplanetas de AAVSO</a></p>
         </section>
 
         <section class="section" id="formacion" data-nav="Formación">
